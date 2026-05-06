@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="body-scheme">
+    <header class="advanced-header">
+        <nav class="nav-bar">
+            <span class="advanced-logo">
+                <h1>Google</h1>
+            </span>
+            <a href="index.html">Google Search</a>
+            <a href="image.html">Image Search</a>
+        </nav>
+    </header>
+    <main class="adv-main">
+        <div class="advanced-header">
+            <h4 class="advsearch">Advanced Search</h4>
+            <h5 class="advfindpage">Find pages with</h5>
+        </div>
+        <form action="https://www.google.com/search" class="advanced-form">
+            <div class="advanced-row">
+                <label for="all">All these words:</label>
+                <input type="text" id="all" class="adinp" name="as_q">
+            </div>
+            <div class="advanced-row">
+                <label for="exact">This exact word or <br>phrase:</label>
+                <input type="text" id="exact" class="adinp" name="as_epq">
+            </div>
+            <div class="advanced-row">
+                <label for="any">Any of these <br>words:</label>
+                <input type="text" id="any" class="adinp" name="as_oq">
+            </div>
+            <div class="advanced-row">
+                <label for="none">None of these <br>words:</label>
+                <input type="text" id="none" class="adinp" name="as_eq">
+            </div>
+            <div class="advanced-row">
+                <div class="spacer"></div> <input type="submit" value="Advanced Search" class="advanced-button">
+            </div>
+        </form>
+    </main>
+</body>
+</html>
